@@ -1,5 +1,5 @@
 /**
- * Nexus SaaS Landing Page - Interactive Logic
+ * Sellopy SaaS Landing Page - Interactive Logic
  */
 
 document.addEventListener('DOMContentLoaded', () => {
